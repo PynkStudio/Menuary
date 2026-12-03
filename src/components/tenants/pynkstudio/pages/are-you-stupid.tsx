@@ -159,6 +159,11 @@ function AreYouStupidInner() {
             <Smartphone aria-hidden="true" /><span><small>Iscriviti alla beta pubblica</small><strong>Android</strong></span><ArrowRight aria-hidden="true" />
           </Link>
         </div>
+        <div className="pynk-container pynk-ays-macpip">
+          <a href="https://macpip.com/apps/are-you-stupid?ref=badge">
+            <img src="https://macpip.com/badge/are-you-stupid.svg" height={58} alt="Listed on MacPip" />
+          </a>
+        </div>
         <div className="pynk-container pynk-ays-hero-links">
           <Link href={href("/lavori/are-you-stupid/privacy")}><ShieldCheck aria-hidden="true" /> Privacy Policy</Link>
           <Link href={href("/lavori/are-you-stupid/en")}>Read in English <ArrowRight aria-hidden="true" /></Link>
