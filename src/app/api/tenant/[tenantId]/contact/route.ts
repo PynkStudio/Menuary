@@ -79,6 +79,14 @@ export async function POST(
         })
       : false;
 
+  // Il sito PerX usa questo endpoint solo per il CRM: avviso e conferma partono da PerX,
+  // con il suo mittente. Se il lead non è salvato lo diciamo, così PerX lo segnala.
+  if (tenantId === "pynkstudio" && body.source === "perx-site") {
+    return leadSaved
+      ? NextResponse.json({ ok: true })
+      : NextResponse.json({ error: "Lead non salvato." }, { status: 500 });
+  }
+
   const content = getTenantContent(tenantId);
   const recipient = content.contact.email?.trim();
   if (!recipient) {

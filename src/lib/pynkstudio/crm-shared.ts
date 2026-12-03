@@ -17,6 +17,7 @@ export const CRM_STATUS_LABELS: Record<CrmStatus, string> = {
 export const CRM_SOURCE_LABELS: Record<string, string> = {
   "landing-ia": "Landing IA in azienda",
   "contact-form": "Modulo contatti",
+  "perx-site": "Sito PerX",
   booking: "Prenotazione call",
   unsubscribe: "Disiscrizione",
   manual: "Inserito a mano",
